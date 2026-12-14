@@ -1,0 +1,16 @@
+name: navotide
+description: NavoTide hyper-local flood warning app, adapted from the supplied HTML prototype.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/navotide_logo.png
